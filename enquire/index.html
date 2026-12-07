@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquire | KADEZ Clothing</title>
+  <meta name="description" content="Enquire with KADEZ Clothing in Marsden about pride tees, sizes and custom name prints. Call 0432 493 346 or send a message.">
+  <link rel="canonical" href="https://ehustle-dev.github.io/kadez-clothing/enquire/">
+  <meta name="theme-color" content="#07090C">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../src/styles.css">
+</head>
+<body class="enquire">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="logo" href="../" aria-label="KADEZ Clothing home">
+      <picture>
+        <source type="image/webp" srcset="../images/logo/crest-200.webp">
+        <img src="../images/logo/crest-200.png" alt="KADEZ Clothing" width="200" height="200" decoding="async">
+      </picture>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="../lookbook/">Lookbook</a>
+      <a class="nav__link" href="../custom/">Custom</a>
+      <a class="nav__link" href="../story/">Story</a>
+      <a class="nav__link" href="./" aria-current="page">Enquire</a>
+    </nav>
+    <a class="header__phone" href="tel:+61432493346">0432 493 346</a>
+    <a class="header__phone-icon" href="tel:+61432493346" aria-label="Call 0432 493 346">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3.2l1.2 3.1-2 1.2a12 12 0 0 0 5.3 5.3l1.2-2 3.1 1.2v3.2A1.8 1.8 0 0 1 16.7 21 14.2 14.2 0 0 1 3 7.3a1.8 1.8 0 0 1 1.8-1.8h1.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="nav-panel" hidden>
+  <a href="../lookbook/">Lookbook</a>
+  <a href="../custom/">Custom</a>
+  <a href="../story/">Story</a>
+  <a href="./">Enquire</a>
+  <a href="tel:+61432493346">0432 493 346</a>
+  <p class="nav-panel__meta">Wear the Culture · Live the Style</p>
+</div>
+<main id="content">
+  <section class="hero hero--type">
+    <div class="hero__copy">
+      <h1>Want a piece? Ask.</h1>
+      <p class="lead">Tell us the design, the size and anything custom. We'll get back to you.</p>
+      <div class="contact-lines">
+        <a href="mailto:kaniiunasa@gmail.com">kaniiunasa@gmail.com</a>
+        <a href="tel:+61432493346">0432 493 346</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--chrome">
+    <div class="wrap form-shell">
+      <div class="form-card">
+        <span class="crest-badge" aria-hidden="true"><img src="../images/logo/crest-96.png" alt="" width="96" height="96"></span>
+        <p class="piece-note" data-piece-note hidden></p>
+        <h2>Send an enquiry.</h2>
+        <p class="form__note" style="margin:0.75rem 0 1rem">Include the piece and your size if you know them.</p>
+        <form class="form" name="contact" action="#" method="post" novalidate>
+          <p class="hp" aria-hidden="true"><label>Leave blank <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <span class="field__error" data-error="name"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <span class="field__error" data-error="email"></span>
+          </div>
+          <div class="field">
+            <label for="piece">Piece</label>
+            <select id="piece" name="piece">
+              <option value="">Not sure yet</option>
+              <option value="samoa-warriors">Samoa Warriors Tee</option>
+              <option value="cook-islands">Cook Islands Tee</option>
+              <option value="tonga">Tonga Tee</option>
+              <option value="maori">Maori Tee</option>
+              <option value="niue">Niue Tee</option>
+              <option value="samoa-women">Samoa Women's Design</option>
+              <option value="custom-name">Custom Name Tee</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Piece, size, custom name, questions"></textarea>
+            <span class="field__error" data-error="message"></span>
+          </div>
+          <button class="btn btn--tide" type="submit">Send enquiry</button>
+          <p class="form__note" data-form-status hidden></p>
+        </form>
+      </div>
+      <aside class="form-aside">
+        <h2>How to get yours.</h2>
+        <div class="lines">
+          <p>See something you like?</p>
+          <p>Send the piece and your size.</p>
+          <p>We'll get back to you.</p>
+        </div>
+        <p class="lead" style="margin-top:1.5rem">Based in Marsden. Happy to help statewide.</p>
+        <p class="cta-row"><a class="link-line" href="../lookbook/">Back to the lookbook →</a></p>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <a class="footer__crest" href="../" aria-label="KADEZ Clothing home">
+      <img src="../images/logo/crest-200.png" alt="" width="200" height="200" loading="lazy" decoding="async">
+    </a>
+    <div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="../lookbook/">Lookbook</a>
+        <a href="../custom/">Custom</a>
+        <a href="../story/">Story</a>
+        <a href="./">Enquire</a>
+      </nav>
+      <p class="footer__contact"><a href="mailto:kaniiunasa@gmail.com">kaniiunasa@gmail.com</a> · <a href="tel:+61432493346">0432 493 346</a></p>
+      <p class="footer__sign">Wear the Culture · Live the Style</p>
+      <p class="footer__copy">© 2026 KADEZ Clothing · Marsden</p>
+    </div>
+  </div>
+</footer>
+<script type="module" src="../src/main.js"></script>
+</body>
+</html>

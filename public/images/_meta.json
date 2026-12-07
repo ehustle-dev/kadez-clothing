@@ -1,0 +1,33 @@
+{
+  "products": [
+    {
+      "slug": "cook-islands",
+      "alt": "Blue Cook Islands pride tee, back print with island couple, flag and outrigger canoe"
+    },
+    {
+      "slug": "samoa-warriors",
+      "alt": "Royal blue Samoa tee, back print with three tattooed warriors, flag and fale"
+    },
+    {
+      "slug": "tonga",
+      "alt": "Red Tonga chest-print tee with crown, shield and island map"
+    },
+    {
+      "slug": "maori",
+      "alt": "White Maori chest-print tee with Tino Rangatiratanga flag and tiki"
+    },
+    {
+      "slug": "niue",
+      "alt": "Yellow Niue chest-print tee with flag, hibiscus and island coastline"
+    },
+    {
+      "slug": "custom-name",
+      "alt": "Black tee with custom name option and Pacific fale hem print"
+    },
+    {
+      "slug": "samoa-women",
+      "alt": "Black Samoa women's design layout with crest, 685 sleeve and fale print"
+    }
+  ],
+  "count": 14
+}
